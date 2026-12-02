@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/86RsnakeGame` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppRsnakeGame`](https://github.com/YuZhangWang/CppRsnakeGame) |
-| 配套博客 | [Rust 贪吃蛇](https://yuzhang.wang/project-cpp-rsnake-game/) |
+| 配套博客 | [Rust 贪吃蛇](https://yuzhang.wang/233-cpp-rsnake-game/) |
 
 ## 目录结构
 
@@ -140,7 +140,7 @@ fn main() {
 
 ## 相关文章
 
-- 博客文章：[Rust 贪吃蛇](https://yuzhang.wang/project-cpp-rsnake-game/)
+- 博客文章：[Rust 贪吃蛇](https://yuzhang.wang/233-cpp-rsnake-game/)
 - GitHub 仓库：[CppRsnakeGame](https://github.com/YuZhangWang/CppRsnakeGame)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
